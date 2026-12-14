@@ -28,7 +28,7 @@ author_profile: true
 
 <h3>Oracle Code Assist</h3>
 
-<p>I led research on the code foundation models behind Oracle Code Assist, specialized for code reasoning and generation in Oracle's languages and codebases, including Java, SQL, and SuiteScript. I led their large-scale continued pretraining on GPU clusters with repository-level context, followed by post-training with reinforcement learning from execution feedback and developer preference data. The models handled code completion, explanation, test generation, and modernization, and were delivered to developers across Oracle.</p>
+<p>I led research on the code foundation models behind Oracle Code Assist, specialized for code reasoning and generation in Oracle's languages and codebases, including Java, SQL, and SuiteScript. I led their large-scale continued pretraining with repository-level context, followed by post-training with reinforcement learning from execution feedback and developer preference data. The models handled code completion, explanation, test generation, and modernization, and were delivered to developers across Oracle.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
