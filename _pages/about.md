@@ -2,7 +2,7 @@
 permalink: /
 title: "Hitesh Laxmichand Patel"
 seo_title: "Hitesh Laxmichand Patel | Principal Applied Scientist at Oracle"
-description: "Hitesh Laxmichand Patel, Principal Applied Scientist at Oracle, has 12 years of experience and researches multilingual, multimodal, and agentic AI, model post-training, retrieval, and evaluation."
+description: "Hitesh Laxmichand Patel, Principal Applied Scientist at Oracle, works on training and evaluating LLMs and vision-language models, including post-training, multilingual reasoning, and agents."
 schema_type: ProfilePage
 last_modified_at: 2026-12-14
 author_profile: true
