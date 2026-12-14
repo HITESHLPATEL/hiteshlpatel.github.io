@@ -58,7 +58,7 @@ author_profile: true
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
   <li>Oracle Product Page: <a href="https://www.oracle.com/artificial-intelligence/vision/">OCI Vision</a></li>
-  <li>Oracle Newsroom: <a href="https://www.oracle.com/news/announcement/oci-ai-services-launch-2021-11-03/">Oracle launches OCI AI Services suite</a></li>
+  <li>Oracle Newsroom (archived): <a href="https://web.archive.org/web/20211206220327/https://www.oracle.com/news/announcement/oracle-announces-new-ai-services-for-oracle-cloud-infrastructure-2021-11-3/">Oracle Announces New AI Services for Oracle Cloud Infrastructure</a></li>
   <li>Oracle Blog: <a href="https://blogs.oracle.com/cloud-infrastructure/post/introducing-oracle-ai-services">Introducing Oracle AI Services</a></li>
 </ul>
 

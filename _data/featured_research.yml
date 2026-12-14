@@ -3,7 +3,7 @@
   highlight: "A benchmark for how disability context affects factual accuracy, tone, and stereotyping in LLM responses."
   title: "AccessEval: Benchmarking Disability Bias in Large Language Models"
   venue: "EMNLP 2025"
-  award: "Best Social Impact Paper Award"
+  award: "Social Impact Award"
   topic: "Fairness and evaluation"
   summary: "A benchmark measuring how disability context affects factual accuracy, tone, and stereotyping in LLM responses."
   paper_url: "https://aclanthology.org/2025.emnlp-main.1653/"
