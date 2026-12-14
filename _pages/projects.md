@@ -16,7 +16,7 @@ author_profile: true
 
 <h3>OCI Generative AI Safety</h3>
 
-<p>I lead safety for OCI Generative AI. My work spans safety post-training, red-teaming, and evaluation across languages and modalities. I align models with safety fine-tuning and reinforcement learning with safety reward models so they refuse harmful requests and stay helpful on legitimate ones, and I red-team them against jailbreaks and prompt injection across multilingual, multimodal, and agentic settings. I also turn safety and privacy policies into behavior that can be measured. This research underpins the guardrail models that give enterprise customers configurable controls for content moderation, prompt-injection detection, and personal data.</p>
+<p>I lead safety for OCI Generative AI, from aligning the foundation models themselves to the guardrail models that check their inputs and outputs, for multilingual, multimodal, and agentic use. I lead their large-scale safety post-training with supervised fine-tuning and reinforcement learning, along with red-teaming and evaluation against jailbreaks, prompt injection, and harmful content. The guardrails cover content moderation, prompt-injection detection, and personal data, and are offered as configurable controls that enterprises use to meet their own safety and compliance requirements.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
@@ -30,7 +30,7 @@ author_profile: true
 
 <h3>Oracle Code Assist</h3>
 
-<p>I led research on the models behind Oracle Code Assist, the AI coding assistant used by developers across Oracle. My work spanned continued pretraining, post-training, and evaluation. I adapted code models to Oracle's languages and codebases, including Java, SQL, and SuiteScript, and post-trained them with reinforcement learning with verifiable rewards from compilers and static analysis, and preference optimization on developers' accept and reject decisions. The models support repository-aware completion, code explanation, test generation, and code modernization, and every release had to pass a secure-code evaluation aligned with CWE categories.</p>
+<p>I led research on the models behind Oracle Code Assist, the AI coding assistant used by developers across Oracle. I adapted code models to Oracle's languages and codebases through continued pretraining and post-training at scale, using compilers and static analysis as verifiable rewards alongside developer preference data. I also led the evaluation of generated code for correctness and security.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
@@ -47,7 +47,7 @@ author_profile: true
 
 <h3>OCI Vision and Document Intelligence</h3>
 
-<p>I was the technical lead for the vision and document AI models behind OCI Vision, from small, efficient vision models to vision-language foundation models. My work spanned pretraining, post-training, and reinforcement learning, supported by large-scale synthetic data generation. The models handled image classification, object detection, OCR, layout-aware document understanding, table structure recognition, and key-value extraction. They were delivered as cloud services that enterprises use to automate procurement, finance, logistics, and ERP workflows.</p>
+<p>I was the technical lead for the vision and document AI models behind OCI Vision, from small, efficient models to vision-language foundation models for multilingual, multimodal document understanding. I led their distributed pretraining and post-training on large GPU clusters, using synthetic data to cover real documents across many languages and layouts. The models handled OCR, layout and table understanding, key-value extraction, and image classification and detection, and were delivered as cloud services that enterprises use for workflows such as finance, procurement, and logistics.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
