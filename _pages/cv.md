@@ -3,7 +3,7 @@ layout: archive
 title: "Professional Profile"
 description: "Hitesh Laxmichand Patel is a Principal Applied Scientist and Tech Lead at Oracle with 12 years of experience, researching LLM post-training, retrieval, and multimodal AI."
 schema_type: ProfilePage
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-13
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -34,6 +34,6 @@ He serves as an area chair, reviewer, and ACL mentor, and contributes to open re
 ## Profiles
 
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=R3X_R9UAAAAJ)
-- [LinkedIn](https://www.linkedin.com/in/hitesh-patel-63ba9210a/)
+- [LinkedIn](https://www.linkedin.com/in/hitesh-laxmichand-patel-63ba9210a/)
 - [GitHub](https://github.com/HITESHLPATEL)
 - [Oracle author profile](https://blogs.oracle.com/authors/hiteshlaxmichand-patel/)
