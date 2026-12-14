@@ -12,6 +12,20 @@
     - Amit Agarwal
     - Hitesh Laxmichand Patel
 
+- slug: no-one-model-catches-every-harm
+  has_research_note: false
+  short_title: "No One Model Catches Every Harm"
+  highlight: "Comparing specialized moderators and general-purpose LLMs as safety layers across different kinds of harm."
+  title: "No One Model Catches Every Harm: Benchmarking Content Moderation Across Safety Scenarios"
+  venue: "EMNLP 2026"
+  award: "Award Nomination"
+  topic: "Safety evaluation"
+  summary: "Comparing specialized moderators and general-purpose LLMs as safety layers across different kinds of harm."
+  paper_url: "https://aclanthology.org/2026.emnlp-main.1748/"
+  authors:
+    - Afshin Oroojlooy
+    - Hitesh Laxmichand Patel
+
 - slug: judging-what-we-cannot-solve
   short_title: "Judging What We Cannot Solve"
   highlight: "Evaluating research-level mathematical solutions through their usefulness on related questions with verifiable answers."
@@ -148,6 +162,7 @@
     - Alice Oh
 
 - slug: spence
+  homepage: false
   has_research_note: false
   short_title: "SPENCE"
   highlight: "Probing text-to-SQL benchmarks for signs of training contamination through controlled changes to query syntax."
@@ -162,3 +177,20 @@
     - Afshin Oroojlooy
     - Graham Horwood
     - Dan Roth
+
+- slug: mlops-bench
+  has_research_note: false
+  short_title: "MLOps-Bench"
+  highlight: "A benchmark for AI agents making production machine learning changes inside real repositories."
+  title: "MLOps-Bench: Benchmarking AI Agents on Production ML Engineering in Real Repositories"
+  venue: "EMNLP 2026"
+  topic: "AI agents"
+  summary: "A benchmark for AI agents making production machine learning changes inside real repositories."
+  paper_url: "https://aclanthology.org/2026.findings-emnlp.1402/"
+  authors:
+    - Quoc Co Tran
+    - Hitesh Laxmichand Patel
+    - Diwakar Mahajan
+    - Kshitij Bakliwal
+    - Avi Sil
+    - Katrin Kirchhoff
