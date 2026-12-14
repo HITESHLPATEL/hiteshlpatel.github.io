@@ -1,63 +1,65 @@
 ---
 layout: archive
 title: "Projects"
-description: "Research and technical leadership by Hitesh Laxmichand Patel in LLM safety, code intelligence, and visual and document understanding at Oracle."
+description: "AI products and systems developed by Hitesh Laxmichand Patel at Oracle, including generative AI safety, Oracle Code Assist, OCI Vision, and document intelligence."
 schema_type: CollectionPage
-last_modified_at: 2026-12-13
+last_modified_at: 2026-10-27
 permalink: /projects/
 author_profile: true
 ---
 
 {% include base_path %}
 
-## Research and Systems
-
-My work connects research in language and vision models with the systems built around them. Across these projects, I have contributed to model development and evaluation, led technical design, and worked with product and engineering teams to bring research into production.
+## Selected Products and Systems
 
 <div class="project-card">
 
-<h3>OCI Generative AI: Safety and Evaluation</h3>
+<h3>OCI Generative AI Safety</h3>
 
-<p>I work on model development and evaluation for Oracle's generative AI safeguards, including content moderation, prompt-injection detection, and protection of sensitive information. A central question is how to detect harmful interactions while preserving useful responses to legitimate requests.</p>
+<p>Research and model development for Oracle's enterprise AI safety stack — the guardrails, content moderation, and policy-enforcement systems that gate generative AI in regulated and multilingual production environments.</p>
 
-<p>My research studies how safety behavior changes across types of harm, languages, and conversational contexts. Our evaluation of 53 models across 11 datasets found that no model family performs best across all safety scenarios. This work provides evidence for selecting and evaluating safeguards against the risks of a particular application.</p>
+<p>The core technical challenge is translating broad safety, privacy, and policy requirements into measurable, testable model behavior. The work spans guard-model training and red-teaming, multilingual content moderation, jailbreak and prompt-injection evaluation, PII detection, and deployment-time risk analysis. It connects LLM alignment research to the operational constraints of enterprise deployments — latency, cost, observability, and policy auditability.</p>
 
-<p class="project-card__refs-label"><strong>Research and resources</strong></p>
+<p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
-  <li><a href="https://aclanthology.org/2026.emnlp-main.1748/">No One Model Catches Every Harm</a> (EMNLP 2026)</li>
-  <li><a href="{{ base_path }}/research/sweeval/">SweEval: Multilingual safety evaluation</a> (NAACL 2025)</li>
-  <li><a href="https://docs.oracle.com/en-us/iaas/Content/generative-ai/guardrails.htm">OCI Generative AI Guardrails documentation</a></li>
+  <li>Oracle Documentation: <a href="https://docs.oracle.com/en-us/iaas/Content/generative-ai/guardrails.htm">Guardrails for OCI Generative AI</a></li>
+  <li>Oracle Release Notes: <a href="https://docs.oracle.com/iaas/releasenotes/generative-ai/ai-guardrails.htm">OCI Generative AI supports AI Guardrails for on-demand mode</a></li>
 </ul>
 
 </div>
 
 <div class="project-card">
 
-<h3>Oracle Code Assist: Code Intelligence</h3>
+<h3>Oracle Code Assist</h3>
 
-<p>I contributed research and modeling work to Oracle Code Assist, with a focus on adapting language models to software development. The work covered code completion, explanation, test generation, and code modernization in enterprise engineering environments.</p>
+<p>Research and modeling work behind <a href="https://www.oracle.com/application-development/code-assist/">Oracle Code Assist</a>, Oracle's enterprise AI coding assistant. The work focused on code-intelligence capabilities for real engineering environments — repository-aware completion, code explanation, test generation, and code modernization across Java, SQL, and SuiteScript.</p>
 
-<p>The research focus was on training and evaluating models for code that is correct, secure, and useful in context. This connected model adaptation with practical questions about how generated code behaves and how developers can use it within an existing codebase.</p>
+<p>The technical thread runs from continued pretraining on internal code corpora, through preference-based post-training using compiler feedback, static-analysis signals, and developer accept/reject telemetry, to a CWE-aligned secure-code evaluation harness used for release gating. The deployed system reaches tens of thousands of Oracle developers.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
+  <li>Oracle Product Page: <a href="https://www.oracle.com/application-development/code-assist/">Oracle Code Assist</a></li>
+  <li>Oracle Blog: <a href="https://blogs.oracle.com/cloud-infrastructure/oracle-code-assist-ai-companion-boost-velocity">Oracle Code Assist: AI companion to boost developer velocity</a></li>
   <li>Oracle Newsroom: <a href="https://www.oracle.com/news/announcement/ocw24-oracle-announces-new-ai-capabilities-to-help-accelerate-application-development-2024-09-10/">Code Assist beta announcement, CloudWorld 2024</a></li>
 </ul>
 
 </div>
 
+## Projects Previously Led
+
 <div class="project-card">
 
-<h3>OCI Vision and Document Intelligence: Visual Understanding</h3>
+<h3>OCI Vision and Document Intelligence</h3>
 
-<p>I served as a technical lead for vision and document AI at Oracle, helping bring models for image recognition and document understanding into OCI services. My work spanned image classification, object detection, OCR, document layout analysis, table recognition, and key-value extraction.</p>
+<p>Technical lead for Oracle's vision and document AI stack — the production models behind <a href="https://www.oracle.com/artificial-intelligence/vision/">OCI Vision</a> and the document-understanding services used inside Oracle Cloud.</p>
 
-<p>This work connects visual recognition with information extraction: recovering useful structure from images and documents with varied layouts and content. It involved developing models and translating them into services that applications could use to classify images and extract information from documents.</p>
+<p>The work spanned image classification and object detection, OCR, layout-aware document understanding, table structure recognition, and key-value extraction from unstructured documents. Models were trained at cloud scale on synthetic and real document corpora and shipped behind enterprise APIs supporting procurement, finance, logistics, and ERP automation. The research thread connects computer vision, multimodal foundation models, and information extraction to the deployment realities of high-throughput enterprise pipelines.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
   <li>Oracle Product Page: <a href="https://www.oracle.com/artificial-intelligence/vision/">OCI Vision</a></li>
   <li>Oracle Newsroom: <a href="https://www.oracle.com/news/announcement/oci-ai-services-launch-2021-11-03/">Oracle launches OCI AI Services suite</a></li>
+  <li>Oracle Blog: <a href="https://blogs.oracle.com/cloud-infrastructure/post/introducing-oracle-ai-services">Introducing Oracle AI Services</a></li>
 </ul>
 
 </div>
