@@ -2,7 +2,7 @@
 layout: archive
 title: "Service"
 description: "Workshop organization, academic reviewing, research mentorship, and open research contributions by Hitesh Laxmichand Patel."
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 permalink: /service/
 author_profile: true
 ---
@@ -20,7 +20,8 @@ author_profile: true
 ### Reviewing {#academic-reviewing}
 
 - **Area Chair:** [ACM The Web Conference (WWW 2027)](https://www2027.thewebconf.org/), [EACL 2027](https://2027.eacl.org/calls/industry/), [NAACL 2027](https://2027.naacl.org/calls/industry_track/), [EMNLP 2026](https://aclanthology.org/2026.emnlp-industry.0.pdf#page=9), [ACL 2026](https://aclanthology.org/2026.acl-industry.0.pdf#page=6), [EMNLP 2025](https://aclanthology.org/2025.emnlp-industry.0.pdf#page=5).
-- **Reviewer / Program Committee:** COLING 2027, CVPR 2027, NAACL 2027, WACV 2027, ICLR 2025–2027, AAAI 2026 (AI Alignment Track), [ACL 2025](https://aclanthology.org/2025.acl-long.0.pdf#page=32), [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.0.pdf#page=36), [KDD 2025 (ADS)](https://kdd.org/kdd2025/applied-data-science-ads-track-program-committee/), [CIS 2024](https://scrs.in/conference/cis2024/committee/technical-program-committee), NeurIPS; [SURGeLLM (ACL 2026)](https://surgellm.github.io/acl2026/organizers/), [KnowledgeNLP (NAACL 2025)](https://aclanthology.org/2025.knowledgenlp-1.0.pdf#page=5), [WiML (NeurIPS 2024)](https://sites.google.com/wimlworkshop.org/wiml-2024/program).
+- **Reviewer:** [ACL](https://aclanthology.org/2025.acl-long.0.pdf#page=32), [EMNLP](https://aclanthology.org/2025.emnlp-main.0.pdf#page=36), NAACL, COLING, ICLR, NeurIPS, CVPR, WACV, AAAI, [KDD](https://kdd.org/kdd2025/applied-data-science-ads-track-program-committee/), and [CIS](https://scrs.in/conference/cis2024/committee/technical-program-committee).
+- **Workshop program committees:** [SURGeLLM](https://surgellm.github.io/acl2026/organizers/) at ACL, [KnowledgeNLP](https://aclanthology.org/2025.knowledgenlp-1.0.pdf#page=5) at NAACL, and [WiML](https://sites.google.com/wimlworkshop.org/wiml-2024/program) at NeurIPS.
 
 </div>
 
