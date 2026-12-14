@@ -58,4 +58,4 @@ I contribute to open research through [SEACrowd](https://seacrowd.org/), the [Mu
 ## Industry Service
 
 - Lead the patent program for Oracle AI Foundation: guide invention disclosures, chair IP review sessions, brainstorm ideas with scientists on the team, and mentor them through filing.
-- Serve as a bar raiser for scientist hiring across the organization.
+- Serve as a Bar Raiser for scientist hiring across the organization.
