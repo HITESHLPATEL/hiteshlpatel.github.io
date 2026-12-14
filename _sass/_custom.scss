@@ -396,11 +396,12 @@
 .page__content a:not(.btn) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.16em;
+  text-decoration-color: var(--global-link-underline-color);
+  text-underline-offset: 0.2em;
 
   &:hover {
     color: var(--global-link-color-hover);
-    text-decoration-thickness: 2px;
+    text-decoration-color: currentColor;
   }
 }
 

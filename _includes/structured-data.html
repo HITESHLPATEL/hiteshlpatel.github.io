@@ -18,6 +18,7 @@
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "New York University", "url": "https://www.nyu.edu/" },
       "description": {{ site.description | jsonify }},
       "knowsAbout": {{ site.author.research_topics | jsonify }},
+      {% if site.author.awards %}"award": {{ site.author.awards | jsonify }},{% endif %}
       "worksFor": {
         "@type": "Organization",
         "name": {{ site.author.employer | jsonify }},

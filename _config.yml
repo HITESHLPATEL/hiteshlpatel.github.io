@@ -96,7 +96,9 @@ author:
   avatar_width     : 320
   avatar_height    : 340
   bio              : "Principal Applied Scientist and Tech Lead"
-  job_title        : "Principal Applied Scientist"
+  job_title        : "Principal Applied Scientist and Tech Lead"
+  awards:
+    - "Social Impact Award, EMNLP 2025, for AccessEval: Benchmarking Disability Bias in Large Language Models"
   research_topics:
     - "Language and vision model post-training and alignment"
     - "Agentic AI"

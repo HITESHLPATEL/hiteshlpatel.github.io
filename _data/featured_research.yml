@@ -1,11 +1,11 @@
 - slug: accesseval
   short_title: "AccessEval"
-  highlight: "A benchmark for how disability context affects factual accuracy, tone, and stereotyping in LLM responses."
+  highlight: "Shows that mentioning a disability makes LLM answers less accurate and more stereotyped."
   title: "AccessEval: Benchmarking Disability Bias in Large Language Models"
   venue: "EMNLP 2025"
   award: "Social Impact Award"
   topic: "Fairness and evaluation"
-  summary: "A benchmark measuring how disability context affects factual accuracy, tone, and stereotyping in LLM responses."
+  summary: "Shows that mentioning a disability makes LLM answers less accurate and more stereotyped."
   paper_url: "https://aclanthology.org/2025.emnlp-main.1653/"
   authors:
     - Srikant Panda
@@ -15,12 +15,12 @@
 - slug: no-one-model-catches-every-harm
   has_research_note: false
   short_title: "No One Model Catches Every Harm"
-  highlight: "Comparing specialized moderators and general-purpose LLMs as safety layers across different kinds of harm."
+  highlight: "Shows that no single moderator or LLM is the best safety layer for every kind of harm."
   title: "No One Model Catches Every Harm: Benchmarking Content Moderation Across Safety Scenarios"
   venue: "EMNLP 2026"
   award: "Award Nomination"
   topic: "Safety evaluation"
-  summary: "Comparing specialized moderators and general-purpose LLMs as safety layers across different kinds of harm."
+  summary: "Shows that no single moderator or LLM is the best safety layer for every kind of harm."
   paper_url: "https://aclanthology.org/2026.emnlp-main.1748/"
   authors:
     - Afshin Oroojlooy
@@ -28,12 +28,12 @@
 
 - slug: judging-what-we-cannot-solve
   short_title: "Judging What We Cannot Solve"
-  highlight: "Evaluating research-level mathematical solutions through their usefulness on related questions with verifiable answers."
+  highlight: "Evaluates research-level math solutions without ground truth by testing whether they help solve related problems with known answers."
   title: "Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation of Research-Level Math"
   venue: "ICML 2026"
   award: "Spotlight"
   topic: "Reasoning and verification"
-  summary: "Evaluating difficult mathematical solutions through their usefulness on related, verifiable problems."
+  summary: "Evaluates research-level math solutions without ground truth by testing whether they help solve related problems with known answers."
   paper_url: "https://proceedings.mlr.press/v306/son26a.html"
   authors:
     - Guijin Son
@@ -65,11 +65,11 @@
 
 - slug: language-mixed-cot
   short_title: "Language-Mixed CoT"
-  highlight: "Studying language-mixed reasoning traces for multilingual reasoning distillation, using Korean as a case study."
+  highlight: "Trains multilingual reasoning models on traces that mix English with the target language, using Korean as a case study."
   title: "Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought"
   venue: "ICLR 2026"
   topic: "Training reasoning models"
-  summary: "Training multilingual reasoning models with language-mixed reasoning traces, studied through Korean reasoning benchmarks."
+  summary: "Trains multilingual reasoning models on traces that mix English with the target language, using Korean as a case study."
   paper_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/804b5e300c9ed4e3ea3b073f186f4adc-Abstract-Conference.html"
   resource_url: "https://huggingface.co/KOREAson"
   resource_label: "Models and data"
@@ -141,11 +141,11 @@
 - slug: world-in-a-frame
   has_research_note: false
   short_title: "World in a Frame"
-  highlight: "Studying how mixed cultural context affects vision-language models and how fine-tuning improves consistency."
+  highlight: "Shows that vision-language models struggle with images that mix cultural elements, and that fine-tuning helps."
   title: "World in a Frame: Understanding Culture Mixing as a New Challenge for Vision-Language Models"
   venue: "CVPR 2026"
   topic: "Multimodal and multicultural AI"
-  summary: "CultureMix tests vision-language models on images combining cultural elements from different regions and studies fine-tuning to improve consistency."
+  summary: "Shows that vision-language models struggle with images that mix cultural elements, and that fine-tuning helps."
   paper_url: "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_World_in_a_Frame_Understanding_Culture_Mixing_as_a_New_CVPR_2026_paper.pdf"
   authors:
     - Eunsu Kim
@@ -181,11 +181,11 @@
 - slug: mlops-bench
   has_research_note: false
   short_title: "MLOps-Bench"
-  highlight: "A benchmark for AI agents making production machine learning changes inside real repositories."
+  highlight: "Tests whether AI agents can make working changes to production ML code in real repositories."
   title: "MLOps-Bench: Benchmarking AI Agents on Production ML Engineering in Real Repositories"
   venue: "EMNLP 2026"
   topic: "AI agents"
-  summary: "A benchmark for AI agents making production machine learning changes inside real repositories."
+  summary: "Tests whether AI agents can make working changes to production ML code in real repositories."
   paper_url: "https://aclanthology.org/2026.findings-emnlp.1402/"
   authors:
     - Quoc Co Tran

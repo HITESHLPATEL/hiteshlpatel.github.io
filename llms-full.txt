@@ -5,7 +5,7 @@ sitemap: false
 ---
 # {{ site.author.name }} — Research and publications
 
-> {{ site.author.bio }} at {{ site.author.employer }}. 12 years of experience.
+> {{ site.author.bio }} at {{ site.author.employer }}. 12 years of experience. Works on training and evaluating multimodal and multilingual foundation models, including LLMs and vision-language models, with research in post-training, reinforcement learning and alignment, reasoning, and agents.
 
 This is a text representation of the public publication list, with abstracts from the linked publication records when available. The HTML publication list is at {{ site.url }}/publications/. An omitted abstract means it has not been verified for this catalog.
 

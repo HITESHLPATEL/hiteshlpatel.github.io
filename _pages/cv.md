@@ -29,7 +29,7 @@ Hitesh has coauthored **40+ peer-reviewed papers** and filed **15+ patents**. Hi
 
 ## Community service
 
-He serves as an area chair, reviewer, and ACL mentor, and contributes to open research through Cohere For AI's Aya initiative and SEACrowd. See his [community service](/service/) and [invited talks](/talks/).
+He serves as an area chair, reviewer, and ACL mentor, and contributes to open research through Cohere Labs' Aya initiative and SEACrowd. See his [community service](/service/) and [invited talks](/talks/).
 
 ## Profiles
 

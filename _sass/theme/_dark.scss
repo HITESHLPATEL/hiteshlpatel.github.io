@@ -46,6 +46,7 @@ html[data-theme="dark"] {
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-light};
     --global-link-color-visited         : #{$link-dark};
+    --global-link-underline-color       : rgba(180, 208, 243, 0.45);
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$link-light};
     --global-nav-hover-bg              : #3d4146;
