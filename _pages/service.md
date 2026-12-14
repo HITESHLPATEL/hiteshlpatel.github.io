@@ -53,7 +53,7 @@ I also served as a mentor for the **ACL Student Research Workshop (SRW), 2025**,
 
 ## Open Research Communities
 
-I contribute to open research through [SEACrowd](https://seacrowd.org/), the [Multilingual Representation Learning (MRL) community](https://mrlbenchmarks.github.io/previous_tasks.html), [Cohere Labs' Aya](https://cohere.com/research/aya), and the [CommonLID collaboration](https://commonlid.org/). Papers from this work include [SEA-VL](https://aclanthology.org/2025.acl-long.916/), [Global PIQA](https://neurips.cc/virtual/2026/poster/139393), [CommonLID](https://aclanthology.org/2026.acl-long.1527/), [INCLUDE-2.0](https://aclanthology.org/2026.emnlp-main.1344/), and [Anthropogenic Regional Adaptation](https://arxiv.org/abs/2604.11490).
+I contribute to open research through [SEACrowd](https://seacrowd.org/), the [Multilingual Representation Learning (MRL) community](https://mrlbenchmarks.github.io/previous_tasks.html), [Cohere Labs' Aya](https://cohere.com/research/aya), and [Common Crawl](https://commoncrawl.org/). Papers from this work include [SEA-VL](https://aclanthology.org/2025.acl-long.916/), [Global PIQA](https://neurips.cc/virtual/2026/poster/139393), [CommonLID](https://aclanthology.org/2026.acl-long.1527/), [INCLUDE-2.0](https://aclanthology.org/2026.emnlp-main.1344/), and [Anthropogenic Regional Adaptation](https://arxiv.org/abs/2604.11490).
 
 ## Industry Service
 
