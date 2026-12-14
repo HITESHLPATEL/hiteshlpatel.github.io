@@ -80,7 +80,7 @@
 .profile-layout {
   #main,
   .masthead__inner-wrap {
-    max-width: 1160px;
+    max-width: 1280px;
   }
 
   @include breakpoint($large) {
@@ -118,8 +118,7 @@
       display: flow-root;
       float: none;
       width: auto;
-      // Keep body text near 70-75 characters per line on wide screens.
-      max-width: 38rem;
+      max-width: none;
       margin-left: 0;
       padding: 0;
     }
