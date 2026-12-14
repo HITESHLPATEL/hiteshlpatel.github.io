@@ -91,7 +91,7 @@ author:
   avatar           : "hitesh.webp"
   avatar_width     : 320
   avatar_height    : 340
-  bio              : "Principal Applied Scientist and Tech Lead, Oracle"
+  bio              : "Principal Applied Scientist and Tech Lead"
   job_title        : "Principal Applied Scientist"
   research_topics:
     - "Language and vision model post-training and alignment"
