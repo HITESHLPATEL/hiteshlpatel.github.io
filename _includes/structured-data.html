@@ -54,6 +54,9 @@
       "about": { "@id": {{ page.paper.url | append: "#paper" | jsonify }} }
       {% endif %}
     }
+    {% if page.url == "/" %},
+    {% include selected-papers-schema.json base=seo_url person_id=person_id %}
+    {% endif %}
     {% if page.paper %},
     {% assign paper_record = site.data.publications | where: "url", page.paper.url | first %}
     {

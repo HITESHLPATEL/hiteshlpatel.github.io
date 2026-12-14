@@ -1,0 +1,39 @@
+{% comment %}
+Homepage "Selected papers" as structured data. The visible list shows titles only;
+this keeps each paper's summary, year, venue, and authors available to search and AI tools.
+Only recognitions recorded as "award" in _data/publications.json are emitted as schema "award".
+{% endcomment %}
+{
+  "@type": "ItemList",
+  "@id": {{ include.base | append: "/#selected-papers" | jsonify }},
+  "name": "Selected papers",
+  "itemListElement": [
+    {% assign selected_position = 0 %}
+    {% for paper in site.data.featured_research %}
+    {% unless paper.homepage == false %}
+    {% assign selected_position = selected_position | plus: 1 %}
+    {% assign paper_record = site.data.publications | where: "url", paper.paper_url | first %}
+    {% capture paper_description %}{{ paper.summary }} {{ paper.venue }}{% if paper.award %}; {{ paper.award }}{% endif %}.{% endcapture %}
+    {% unless selected_position == 1 %},{% endunless %}
+    {
+      "@type": "ListItem",
+      "position": {{ selected_position }},
+      "item": {
+        "@type": "ScholarlyArticle",
+        "@id": {{ paper.paper_url | append: "#paper" | jsonify }},
+        "url": {{ paper.paper_url | jsonify }},
+        "name": {{ paper.title | jsonify }},
+        "description": {{ paper_description | strip | jsonify }},
+        {% if paper_record.year %}"datePublished": {{ paper_record.year | append: "" | jsonify }},{% endif %}
+        {% if paper_record.recognition_type == "award" %}"award": {{ paper_record.recognition | jsonify }},{% endif %}
+        "author": [
+          {% for author_name in paper.authors %}
+          { "@type": "Person", "name": {{ author_name | jsonify }}{% if author_name == site.author.name %}, "@id": {{ include.person_id | jsonify }}{% endif %} }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+      }
+    }
+    {% endunless %}
+    {% endfor %}
+  ]
+}
