@@ -28,7 +28,7 @@ author_profile: true
 
 <h3>Oracle Code Assist</h3>
 
-<p>I led research on the models behind Oracle Code Assist, adapting code foundation models to Oracle's own languages and codebases, including Java, SQL, and SuiteScript. I led their continued pretraining, post-training, and evaluation at scale, using compilers and static analysis as verifiable rewards alongside developer preference data. The models handled repository-aware code completion, code explanation, test generation, and code modernization, and were delivered to developers across Oracle.</p>
+<p>I led research on the code foundation models behind Oracle Code Assist, specialized for code reasoning and generation in Oracle's languages and codebases, including Java, SQL, and SuiteScript. I led their large-scale continued pretraining on GPU clusters with repository-level context, followed by post-training with reinforcement learning from execution feedback and developer preference data. The models handled code completion, explanation, test generation, and modernization, and were delivered to developers across Oracle.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
@@ -43,7 +43,7 @@ author_profile: true
 
 <h3>OCI Vision and Document Intelligence</h3>
 
-<p>I was the technical lead for the vision and document AI models behind OCI Vision, from small, efficient models to vision-language foundation models for multilingual, multimodal document understanding. I led their distributed pretraining and post-training on large GPU clusters, using synthetic data to cover real documents across many languages and layouts. The models handled OCR, layout and table understanding, key-value extraction, and image classification and detection, and were delivered as cloud services that enterprises use for workflows such as finance, procurement, and logistics.</p>
+<p>I was the technical lead for the vision and document AI models behind OCI Vision, from small, efficient models to vision-language foundation models for multilingual, multimodal document understanding. I led their distributed pretraining and post-training on large GPU clusters, using a mix of real and synthetic documents across many languages and layouts. The models handled OCR, layout and table understanding, key-value extraction, and image classification and detection, and were delivered as cloud services that enterprises use for workflows such as finance, procurement, and logistics.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
