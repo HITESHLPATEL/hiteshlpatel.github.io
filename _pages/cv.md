@@ -35,5 +35,4 @@ He serves as an area chair, reviewer, and ACL mentor, and contributes to open re
 
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=R3X_R9UAAAAJ)
 - [LinkedIn](https://www.linkedin.com/in/hitesh-laxmichand-patel-63ba9210a/)
-- [GitHub](https://github.com/HITESHLPATEL)
 - [Oracle author profile](https://blogs.oracle.com/authors/hiteshlaxmichand-patel/)
