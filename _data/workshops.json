@@ -13,10 +13,16 @@
   },
   {
     "id": "craft-coling-2027",
-    "name": "CRAFT",
+    "name": "CRAFT: Curation, Reproducibility, and Accountability for Training Foundation Models",
     "conference": "COLING 2027",
     "role": "Workshop Organizer",
-    "role_source": "https://hiteshlpatel.github.io/service/#academic-service"
+    "url": "https://craft-2027.github.io/",
+    "role_source": "https://craft-2027.github.io/organizers.html",
+    "overview": "CRAFT examines the lifecycle of foundation-model training data, from acquisition and curation to analysis and provenance tracking. The workshop explores how data recipes are designed, evaluated, and documented across languages and modalities to support transparent and reproducible model development.",
+    "overview_source": "https://craft-2027.github.io/",
+    "topics": ["Training data curation", "Foundation models", "Reproducibility", "Data provenance"],
+    "location": "Macau, China",
+    "source_reviewed_on": "2026-12-13"
   },
   {
     "id": "grail-v-cvpr-2026",
