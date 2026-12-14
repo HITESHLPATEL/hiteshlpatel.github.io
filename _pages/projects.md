@@ -10,13 +10,11 @@ author_profile: true
 
 {% include base_path %}
 
-## Research in Production
-
 <div class="project-card">
 
-<h3>OCI Generative AI Safety</h3>
+<h3>Foundation Model Safety</h3>
 
-<p>I lead safety for OCI Generative AI, from aligning the foundation models themselves to the guardrail models that check their inputs and outputs, for multilingual, multimodal, and agentic use. I lead their large-scale safety post-training with supervised fine-tuning and reinforcement learning, along with red-teaming and evaluation against jailbreaks, prompt injection, and harmful content. The guardrails cover content moderation, prompt-injection detection, and personal data, and are offered as configurable controls that enterprises use to meet their own safety and compliance requirements.</p>
+<p>I led safety for Oracle's foundation models, from aligning the models themselves to the guardrail models that checked their inputs and outputs, for multilingual, multimodal, and agentic use. I led their large-scale safety post-training with supervised fine-tuning and reinforcement learning, along with red-teaming and evaluation against jailbreaks, prompt injection, and harmful content. A central goal was improving safety without over-refusing legitimate requests, and this work carried into the guardrails that enterprises configure for their own safety and compliance needs.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
@@ -30,7 +28,7 @@ author_profile: true
 
 <h3>Oracle Code Assist</h3>
 
-<p>I led research on the models behind Oracle Code Assist, the AI coding assistant used by developers across Oracle. I adapted code models to Oracle's languages and codebases through continued pretraining and post-training at scale, using compilers and static analysis as verifiable rewards alongside developer preference data. I also led the evaluation of generated code for correctness and security.</p>
+<p>I led research on the models behind Oracle Code Assist, adapting code foundation models to Oracle's own languages and codebases, including Java, SQL, and SuiteScript. I led their continued pretraining, post-training, and evaluation at scale, using compilers and static analysis as verifiable rewards alongside developer preference data. The models handled repository-aware code completion, code explanation, test generation, and code modernization, and were delivered to developers across Oracle.</p>
 
 <p class="project-card__refs-label"><strong>Public references</strong></p>
 <ul class="project-card__refs">
@@ -40,8 +38,6 @@ author_profile: true
 </ul>
 
 </div>
-
-## Earlier Work
 
 <div class="project-card">
 
