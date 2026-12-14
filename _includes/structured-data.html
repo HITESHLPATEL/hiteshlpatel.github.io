@@ -54,11 +54,13 @@
       {% endif %}
     }
     {% if page.paper %},
+    {% assign paper_record = site.data.publications | where: "url", page.paper.url | first %}
     {
       "@type": "ScholarlyArticle",
       "@id": {{ page.paper.url | append: "#paper" | jsonify }},
       "url": {{ page.paper.url | jsonify }},
       "name": {{ page.paper.title | jsonify }},
+      {% if paper_record.year %}"datePublished": {{ paper_record.year | append: "" | jsonify }},{% endif %}
       "identifier": {{ page.paper.doi | default: page.paper.identifier | default: page.paper.url | jsonify }},
       "author": [
         {% for author_name in page.paper.authors %}

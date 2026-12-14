@@ -74,6 +74,8 @@ social:
     - "https://github.com/HITESHLPATEL"
     - "https://x.com/hitesh_lpatel"
     - "https://blogs.oracle.com/authors/hiteshlaxmichand-patel/"
+    - "https://orcid.org/0009-0009-7492-5173"
+    - "https://dblp.org/pid/374/6181.html"
 
 
 # Analytics
@@ -88,6 +90,8 @@ author:
   name             : "Hitesh Laxmichand Patel"
   alternate_names:
     - "Hitesh Patel"
+    - "Hitesh L. Patel"
+    - "Hitesh L Patel"
   avatar           : "hitesh.webp"
   avatar_width     : 320
   avatar_height    : 340

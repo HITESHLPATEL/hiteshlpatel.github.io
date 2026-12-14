@@ -118,7 +118,8 @@
       display: flow-root;
       float: none;
       width: auto;
-      max-width: none;
+      // Keep body text near 70-75 characters per line on wide screens.
+      max-width: 38rem;
       margin-left: 0;
       padding: 0;
     }
@@ -303,6 +304,28 @@
     font-size: clamp(15px, 0.9rem, 17px);
     line-height: 1.55;
     color: var(--global-text-color);
+  }
+
+  // Long consortium author lists stay in the HTML but start collapsed.
+  .publication__all-authors {
+    margin: -0.2rem 0 0.45rem;
+
+    > summary {
+      width: fit-content;
+      cursor: pointer;
+      font-size: clamp(14px, 0.85rem, 16px);
+      color: var(--global-link-color);
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    > summary:hover {
+      color: var(--global-link-color-hover);
+    }
+
+    &[open] > summary {
+      margin-bottom: 0.35rem;
+    }
   }
 
   .publication__meta {

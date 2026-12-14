@@ -87,7 +87,7 @@
   },
   {
     "title": "Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought",
-    "url": "https://openreview.net/pdf?id=ABc5y3741T",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/804b5e300c9ed4e3ea3b073f186f4adc-Abstract-Conference.html",
     "year": 2026,
     "venue": "ICLR'26",
     "authors": [
@@ -921,7 +921,7 @@
   },
   {
     "title": "PCRI: Measuring Context Robustness in Multimodal Models for Enterprise Applications",
-    "url": "https://aclanthology.org/2025.emnlp-industry.14.pdf",
+    "url": "https://aclanthology.org/2025.emnlp-industry.14/",
     "year": 2025,
     "venue": "EMNLP'25",
     "authors": [
@@ -944,7 +944,7 @@
   },
   {
     "title": "FlexDoc: Parameterized Sampling for Diverse Multilingual Synthetic Documents for Training Document Understanding Models",
-    "url": "https://aclanthology.org/2025.emnlp-industry.105.pdf",
+    "url": "https://aclanthology.org/2025.emnlp-industry.105/",
     "year": 2025,
     "venue": "EMNLP'25",
     "authors": [
@@ -1240,7 +1240,7 @@
   },
   {
     "title": "SweEval: Do LLMs Really Swear? A Safety Benchmark for Testing Limits for Enterprise Use",
-    "url": "https://aclanthology.org/2025.naacl-industry.46.pdf",
+    "url": "https://aclanthology.org/2025.naacl-industry.46/",
     "year": 2025,
     "venue": "NAACL'25",
     "authors": [
@@ -1263,7 +1263,7 @@
   },
   {
     "title": "Hybrid AI for Responsive Multi-Turn Online Conversations with Novel Dynamic Routing and Feedback Adaptation",
-    "url": "https://aclanthology.org/2025.knowledgenlp-1.20.pdf",
+    "url": "https://aclanthology.org/2025.knowledgenlp-1.20/",
     "year": 2025,
     "venue": "NAACL'25",
     "authors": [

@@ -3,6 +3,7 @@
   "@id": {{ include.publication.url | append: "#paper" | jsonify }},
   "url": {{ include.publication.url | jsonify }},
   "name": {{ include.publication.title | jsonify }},
+  {% if include.publication.year %}"datePublished": {{ include.publication.year | append: "" | jsonify }},{% endif %}
   "description": {% capture listing_description %}{{ include.publication.venue }}{% if include.publication.recognition %}; {{ include.publication.recognition }}{% endif %}.{% endcapture %}{{ listing_description | jsonify }},
   "author": [
     {% for author_name in include.publication.authors %}
